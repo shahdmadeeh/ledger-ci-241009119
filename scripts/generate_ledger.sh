@@ -52,7 +52,7 @@ echo "-Maintainer ID: $maintainer_id"
 echo "-Total Transactions: $total_tx"
 echo "-Approved Volume: \$$approved_volume"
 echo "-Flagged or Declined: $total_issues"
-echo "-High-Value Transactions (>\$$high_value_limit): $high_value_tx"
+echo "-High-Value Transactions (>$high_value_limit): $high_value_tx"
 echo
 echo "## Breakdown by Category"
 
