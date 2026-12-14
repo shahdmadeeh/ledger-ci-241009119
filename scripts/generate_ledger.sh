@@ -65,4 +65,3 @@ for category in $(printf '%s\n' "${!cat_tx[@]}" | sort); do
 
     echo "-$category: ${cat_tx[$category]} transactions (\$${cat_approved[$category]:-0} approved, ${cat_issues[$category]:-0} issues) [$label]"
 done
-CARD_NUMBER=4111-2222-3333-4444
